@@ -1,0 +1,8 @@
+alpaca-py
+pandas_market_calendars
+pyarrow
+gymnasium
+stable-baselines3
+torch
+pandas
+numpy
